@@ -1,6 +1,5 @@
-Welcome to the Jinawiri-Fresh-Produce!
-One Pager Document
-# JINAWIRI FRESH PRODUCE
+Welcome to the Jinawiri-Fresh-Produce website. This is a One Pager Document description of the website
+# JINAWIRI FRESH PRODUCE WEBSITE
 # PROJECT DESCRIPTION
 ## Project description
 Jinawiri Fresh Produce is a project for a fresh produce company in Nairobi Kenya. The project aims at increasing market reach therefore there is a need for a website to help advertise and manage the business.
@@ -11,7 +10,7 @@ ii. The website will help to Showcase the business to prospective customers.
 iii. The website will increase the chance of getting more leads.
 iv. The website will help save time and improve customer service because it will contain basic information about the business.
 ## Project Scope
-To achieve the above-named, the project will implement a responsive website that will be accessible over the internet through: Smartphones, Small devices (iPads and iPad-like devices), Laptops, desktops, and large systems.
+To achieve the above-named, the project will implement a responsive website that will be accessible over the internet via Smartphones, Small devices (iPads and iPad-like devices), Laptops, desktops, and large systems.
 The functionalities that will be implemented at a high level are: -
 ## Risks
 The website is vulnerable to risks such as data breaches, unauthorized access, phishing attacks, malware and ransomware, website downtime and reputation damage.
